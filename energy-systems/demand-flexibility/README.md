@@ -1,0 +1,1 @@
+Demand flexibility can improve grid utilization, according to an analysis of public historical load data from different balancing authorities provided by the U.S. Energy Information Administration (EIA).
